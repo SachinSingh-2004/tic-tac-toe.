@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe Beginner Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Start Page -->
+  <div class="box" id="startPage">
+    <h2>Tic Tac Toe</h2>
+    <select id="mode">
+      <option value="1">1 Player</option>
+      <option value="2">2 Players</option>
+    </select>
+    <input id="p1" placeholder="Player 1 Name (X)" />
+    <input id="p2" placeholder="Player 2 / Computer (O)" />
+    <button onclick="start()">Start</button>
+  </div>
+
+  <!-- Game Page -->
+  <div class="box hidden" id="gamePage">
+    <h3 id="turnText"></h3>
+    <div id="board" class="grid"></div>
+    <p id="result" class="status"></p>
+    <button onclick="playAgain()">Play Again</button>
+    <button onclick="backToStart()">New Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
